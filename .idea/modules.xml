@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/05_dat_mining.iml" filepath="$PROJECT_DIR$/.idea/05_dat_mining.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../SKN_2nd/.idea/SKN_2nd.iml" filepath="$PROJECT_DIR$/../SKN_2nd/.idea/SKN_2nd.iml" />
     </modules>
   </component>
 </project>
